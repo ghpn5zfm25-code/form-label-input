@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Etiqueta INPUT</title>
+</head>
+<body>
+
+    <h1>Etiqueta INPUT</h1>
+
+    <h2>1. ¿Qué es INPUT?</h2>
+    <p>
+        La etiqueta &lt;input&gt; sirve para crear campos
+        donde los usuarios pueden introducir información
+        en un formulario, como nombres, correos electrónicos,
+        contraseñas o fechas.
+    </p>
+
+    <h2>2. ¿Para qué sirve?</h2>
+    <p>
+        Sirve para recoger datos que introduce el usuario.
+        Tiene diferentes tipos de campos, que se indican
+        mediante el atributo type.
+    </p>
+
+    <h2>3. Sintaxis básica</h2>
+    <p>
+        Para crear un campo utilizamos la etiqueta
+        &lt;input&gt; y el atributo type para indicar
+        qué tipo de información queremos recibir.
+        INPUT no necesita una etiqueta de cierre.
+    </p>
+
+    <pre>
+&lt;input type="text"&gt;
+    </pre>
+
+    <h2>4. Ejemplo práctico</h2>
+    <pre>
+&lt;label for="correo"&gt;Correo electrónico:&lt;/label&gt;
+&lt;input type="email" id="correo"&gt;
+
+&lt;label for="edad"&gt;Edad:&lt;/label&gt;
+&lt;input type="number" id="edad"&gt;
+    </pre>
+
+    <h2>5. Resultado visual</h2>
+    <label for="correo-ejemplo">Correo electrónico:</label>
+    <input type="email" id="correo-ejemplo" placeholder="ejemplo@correo.com">
+
+    <label for="edad-ejemplo">Edad:</label>
+    <input type="number" id="edad-ejemplo" placeholder="Tu edad">
+
+    <h2>6. Buenas prácticas de uso</h2>
+    <ul>
+        <li>Elegir el tipo de INPUT adecuado para cada dato.</li>
+        <li>Utilizar LABEL para explicar qué debe escribir el usuario.</li>
+        <li>Usar el atributo required cuando un campo sea obligatorio.</li>
+        <li>Asignar un id a cada campo para relacionarlo con su LABEL.</li>
+    </ul>
+
+</body>
+</html>
+```
