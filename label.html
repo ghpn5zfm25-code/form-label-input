@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Etiqueta LABEL</title>
+</head>
+<body>
+
+    <h1>Etiqueta LABEL</h1>
+
+    <h2>1. ¿Qué es LABEL?</h2>
+    <p>
+        La etiqueta &lt;label&gt; sirve para poner un texto
+        que identifica o describe un campo de un formulario.
+        Por ejemplo, indica al usuario dónde debe escribir
+        su nombre, correo electrónico o contraseña.
+    </p>
+
+    <h2>2. ¿Para qué sirve?</h2>
+    <p>
+        Sirve para indicar qué información debe introducir
+        el usuario en cada campo del formulario. También
+        facilita el uso de los formularios y mejora la
+        accesibilidad.
+    </p>
+
+    <h2>3. Sintaxis básica</h2>
+    <p>
+        Para utilizar LABEL escribimos la etiqueta
+        &lt;label&gt; al principio del texto y
+        &lt;/label&gt; al final. Se puede relacionar
+        con un campo INPUT utilizando el atributo for.
+    </p>
+
+    <pre>
+&lt;label for="nombre"&gt;
+    Escribe tu nombre:
+&lt;/label&gt;
+    </pre>
+
+    <h2>4. Ejemplo práctico</h2>
+    <pre>
+&lt;label for="nombre"&gt;Nombre:&lt;/label&gt;
+&lt;input type="text" id="nombre"&gt;
+    </pre>
+
+    <h2>5. Resultado visual</h2>
+    <label for="nombre-ejemplo">Nombre:</label>
+    <input type="text" id="nombre-ejemplo" placeholder="Escribe tu nombre">
+
+    <h2>6. Buenas prácticas de uso</h2>
+    <ul>
+        <li>Utilizar LABEL para describir cada campo.</li>
+        <li>Relacionar el atributo for con el id del INPUT.</li>
+        <li>Escribir textos claros y fáciles de entender.</li>
+        <li>No utilizar etiquetas LABEL sin necesidad.</li>
+    </ul>
+
+</body>
+</html>
+```
